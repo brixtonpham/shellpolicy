@@ -1,0 +1,17 @@
+target/
+dist/
+build/
+*.so
+*.pyd
+*.dll
+*.dylib
+*.node
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+node_modules/
+bindings/node/native.js
+bindings/node/native.d.ts
+.DS_Store
